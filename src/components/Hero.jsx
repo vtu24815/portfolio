@@ -57,10 +57,13 @@ function Hero() {
         </p>
 
         <div className="hero-actions">
-          <a href="/resume.pdf" download className="primary-btn">
-            Download Resume
-          </a>
-
+          <a
+  href={`${import.meta.env.BASE_URL}resume.pdf`}
+  download
+  className="primary-btn"
+>
+  Download Resume
+</a>
           <a href="#contact" className="secondary-btn">
             Contact Me
             <FiArrowRight />
@@ -105,7 +108,10 @@ function Hero() {
       <div className="hero-right">
         <div className="orbit">
           <div className="profile-circle">
-            <img src="/profile.png" alt="Syed Tehazeeb" />
+            <img
+  src={`${import.meta.env.BASE_URL}profile.png`}
+  alt="Syed Tehazeeb"
+/>
           </div>
 
           <div className="tech-card react">

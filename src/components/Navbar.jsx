@@ -5,7 +5,10 @@ function Navbar() {
   return (
     <nav className="navbar">
       <div className="brand">
-        <img src="/favicon.png" alt="logo" />
+        <img
+  src={`${import.meta.env.BASE_URL}favicon.png`}
+  alt="logo"
+/>
         <h2>Tehazeeb</h2>
       </div>
 
@@ -19,9 +22,13 @@ function Navbar() {
         <a href="#contact">Contact</a>
       </div>
 
-      <a href="/resume.pdf" download className="resume-btn">
-        Download Resume <FiDownload />
-      </a>
+      <a
+  href={`${import.meta.env.BASE_URL}resume.pdf`}
+  download
+  className="resume-btn"
+>
+  Download Resume
+</a>
     </nav>
   );
 }
