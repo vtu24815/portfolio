@@ -1,0 +1,65 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #050816;
+  color: white;
+}
+
+.app {
+  overflow-x: hidden;
+}
+
+section {
+  padding: 90px 10%;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #a855f7, #22d3ee);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.btn {
+  padding: 12px 24px;
+  border-radius: 30px;
+  border: none;
+  background: linear-gradient(90deg, #7b2ff7, #00f5ff);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 25px rgba(123, 47, 247, 0.25);
+}
+
+.title {
+  font-size: 38px;
+  margin-bottom: 35px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 70px 6%;
+  }
+
+  .title {
+    font-size: 30px;
+  }
+}

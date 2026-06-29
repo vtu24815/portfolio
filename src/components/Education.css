@@ -1,0 +1,30 @@
+.timeline {
+  max-width: 850px;
+  margin: auto;
+  display: grid;
+  gap: 25px;
+}
+
+.timeline-card {
+  padding: 28px;
+  border-left: 4px solid #22d3ee;
+}
+
+.timeline-card span {
+  color: #22d3ee;
+  font-weight: 600;
+}
+
+.timeline-card h3 {
+  margin-top: 10px;
+  font-size: 24px;
+}
+
+.timeline-card h4 {
+  color: #c084fc;
+  margin: 8px 0;
+}
+
+.timeline-card p {
+  color: #d1d5db;
+}

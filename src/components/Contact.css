@@ -1,0 +1,35 @@
+.contact-card {
+  max-width: 750px;
+  margin: auto;
+  padding: 35px;
+  text-align: center;
+}
+
+.contact-card p {
+  color: #d1d5db;
+  font-size: 18px;
+}
+
+.contact-card h3 {
+  font-size: 28px;
+  margin: 20px 0 30px;
+}
+
+.contact-links {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.contact-links a {
+  text-decoration: none;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 28px;
+  background: linear-gradient(90deg, #7b2ff7, #00f5ff);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}

@@ -1,0 +1,17 @@
+.achievement-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+.achievement-card {
+  padding: 24px;
+  font-weight: 600;
+  line-height: 1.5;
+  transition: 0.3s;
+}
+
+.achievement-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 30px rgba(34, 211, 238, 0.4);
+}
